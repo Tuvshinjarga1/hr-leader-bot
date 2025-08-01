@@ -1,0 +1,10 @@
+botbuilder-core
+botbuilder-schema
+flask
+asyncio
+aiofiles
+werkzeug
+requests
+python-dotenv
+openai
+aiohttp
